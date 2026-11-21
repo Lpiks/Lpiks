@@ -1,18 +1,66 @@
+<div align="center">
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Lpiks&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Lpiks&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Lpiks&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+# Abdelhadi Hammaz
+### Senior Full-Stack & Systems Engineer · Process Engineering Systems Architect
+**Algiers, Algeria · Open to Global Remote Engineering & Systems Architecture Roles**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelhadi-hammaz)
+[![Portfolio](https://img.shields.io/badge/Portfolio-06b6d4?style=flat-square&logo=firefox-browser&logoColor=white)](https://abdelhadi-hammaz.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lpiks)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:elhadihammaz@outlook.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Lpiks&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Lpiks&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🏛️ Engineering Pedagogy & Scientific Pedigree
+A rare intersection of **Chemical Process Engineering** (*USTHB Master 2 — Mention Très Bien*) and **Full-Stack Systems Architecture**. I design software systems with the deterministic discipline of industrial petrochemical refineries (Sonatrach / Saidal standards): mathematical mass conservation, strict state boundaries, offline-first resilience, and zero tolerance for unhandled failures.
+
+* 🎓 **M.Sc. in Sustainable Development Process Engineering (IDDD)** — USTHB (*Mention Très Bien, June 2026*)
+  * *Thesis*: Environmental Management Plan & Digital Monitoring System for Central Hydrocarbon Storage, Algiers Refinery (*Sonatrach*).
+* 🎓 **B.Sc. in Chemical Process Engineering (Génie des Procédés)** — USTHB (*June 2024*)
+* 🏭 **Industrial Grounding**: Operational diagnostics at **Sonatrach (Sidi Rzine Refinery)** and pharmaceutical QA/QC at **Groupe Saidal**.
+
+---
+
+### 🚀 Production Platforms & Architectural Highlights
+
+#### 1. BATIMEX PRO — Enterprise BTP, Roofing & Waterproofing Platform
+* **Stack**: `React 19` · `TypeScript Strict` · `Vite` · `Tailwind v4` · `Zustand 5`
+* Engineered a real-time trigonometric DTU slope converter ($\text{Slope} = \tan(\theta) \times 100$) and dynamic SVG 2-slope roof geometry renderer with live water runoff vectors.
+* Full Administrative CRM with automated quotation (*Devis*) and invoice (*Facture*) generation conforming to French statutory requirements.
+* Zero-Default-UI architecture: bespoke dark architectural modals, custom numeric/select controls, and 100% responsiveness down to 320px mobile viewports.
+
+#### 2. El-Mouhami Pro V3.0 (المحامي برو) — Production Legal ERP & AI Assistant
+* **Stack**: `Electron 44` · `React 19` · `TypeScript` · `Rust` · `Tauri 2` · `SQLite` · `Supabase`
+* Built for Supreme Court and Council of State litigation practice.
+* **Algorithmic Deadline Engine**: Hardcoded Algerian CPCA statutory calculations (Arts. 304, 327, 336, 354) with automatic Friday/Saturday weekend prorogation.
+* **Hardware Scanner Bridge**: Direct execution of Epson WorkForce DS-530 II and Canon duplex ADF scanners via WIA/TWAIN into an indexed Electronic Document Management (GED) vault.
+* **100% In-Memory PII Anonymization**: Real-time regex masking of phone numbers, national IDs, and court dockets prior to cloud LLM processing.
+* **Local Embedded Vector RAG**: Pure-Rust cosine similarity vector search over legal codes (`rusqlite`).
+
+#### 3. Kouini Caravane 3D — WebGL 3D Commercial Configurator
+* **Stack**: `Three.js` · `React Three Fiber (R3F)` · `Drei` · `Next.js` · `Tailwind CSS`
+* Real-time 3D browser-based parametric configurator for custom commercial trailers and camper bodies.
+* Dynamic material swaps, real-time lighting physics, and live Bill-of-Materials (BOM) quote estimation engine.
+
+#### 4. SMAE — Refinery Environmental Monitoring System
+* **Stack**: `Node.js` · `Express` · `React` · `MongoDB` · `Chart.js`
+* Real-time atmospheric emission modeling ($SO_x$, $NO_x$, $CO_2$, VOCs) and storage tank vapor loss calculations using **API 2517** standards for Sonatrach Sidi Rzine Refinery. Ranked ~88% production-ready during university-refinery defense.
+
+---
+
+### 🛠️ Core Technical Arsenal
+
+```
+Front-End & 3D        │ React 19, Next.js 15, TypeScript, Tailwind CSS v4, Three.js / WebGL, Zustand 5, Redux
+Desktop & Systems     │ Rust, Tauri 2, Electron, Python, C++, Local SQLite (rusqlite), Hardware Bridges (WIA/CLI)
+Back-End & Data       │ Node.js, Express, PostgreSQL / Supabase (RLS, GIN), MongoDB Atlas, Redis, Docker, Zod
+Mobile & Streaming    │ React Native, Expo, WebSockets, HLS Audio Streaming, Groq Whisper STT, Multimodal Vision
+```
+
+---
+
+<div align="center">
+  <sub>Engineered with deterministic architecture, mathematical rigor, and sovereign privacy.</sub>
+</div>

@@ -3,7 +3,10 @@
 **Senior Full-Stack & Systems Engineer | Process Engineering Systems Architect**  
 Algiers, Algeria • Open to Global Remote Engineering & Systems Architecture Roles  
 
-[LinkedIn](https://www.linkedin.com/in/abdelhadi-hammaz) • [GitHub](https://github.com/Lpiks) • [Email](mailto:elhadi.hammaz@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelhadi-hammaz)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=googlechrome&logoColor=white)](https://abdelhadi-hammaz.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/Lpiks)
+[![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:elhadihammaz@outlook.com)
 
 ---
 

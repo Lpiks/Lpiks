@@ -73,11 +73,12 @@ Stealth & Scrapers   :: Playwright Stealth, Puppeteer Extra, Ghost-Cursor (Bézi
 * **Physics & Mass Distribution Engine:** Calculates live vehicle axle weight distribution, center of gravity shift, solar power capacity, and water storage in real time.
 * **Automated Factory BOM Generation:** One-click compiler exporting industrial Bill-of-Materials (BOM) PDFs with precise costing for manufacturing assembly lines.
 
-#### 06 // BATIMEX PRO & YAZIX SHIP — BTP Trigonometry & Secured E-Commerce
-* **Repositories:** [Lpiks/Yazix-Ship](https://github.com/Lpiks/Yazix-Ship) • [Lpiks/Yazex-Games](https://github.com/Lpiks/Yazex-Games)
-* **BATIMEX PRO (BTP & Étanchéité):** Engineered an interactive DTU slope converter ($\text{Slope} = \tan(\theta) \times 100$) with a live dynamic SVG 2-slope roof runoff projector, integrated administrative CRM, and statutory French quotation/invoice (*Devis/Facture*) generation.
-* **Yazix Ship (Streetwear E-Commerce):** Custom visual canvas customizer ("The Forge"), dynamic club allegiance theme switcher, anti-bot honeypots, rate-limiting, and 58-wilaya logistics matrix.
-* **Zero-Default-UI Law:** 100% bespoke form controls, custom modal architectures, and zero raw browser alerts.
+#### 06 // PERFECT METAL ERP — Industrial CPQ, Slat Fabrication & Powder Coating OS
+* **Repository:** [Lpiks/perfect-metal](https://github.com/Lpiks/perfect-metal)
+* **Stack:** `Electron Native` • `React 19 Strict` • `TypeScript` • `Zustand 5` • `Tailwind CSS v4` • `100% Offline-First`
+* **Deterministic Industrial CPQ:** Configures commercial rolling shutters in millimeters with automated curtain mass ($kg$), motor torque sizing ($Nm$), axle diameter selection ($arnothing 60-133\text{ mm}$), and compensatory spring boxes.
+* **Vector CAD & Real-Time Coating:** Interactive 2D SVG vector shutter preview with real-time RAL powder colorimetry (surface area $m^2$ and powder consumption per 200°C oven cycle).
+* **Workshop Cutting Slips (Fiche de Débit):** Automatically generates A4 cutting sheets ($L - 20\text{ mm}$) and coordinates a 6-stage factory Kanban from quotation to installation.
 
 #### 07 // SMAE — Chemical Process Emissions & API 2517 Hydrocarbon Modeling
 * **Domain:** Environmental Engineering & Petrochemical Refining (*Sonatrach Sidi Rzine Refinery*)
@@ -90,6 +91,13 @@ Stealth & Scrapers   :: Playwright Stealth, Puppeteer Extra, Ghost-Cursor (Bézi
 * **Stack:** `Expo SDK 54` • `React 19` • `expo-audio` • `Node.js / Express 5` • `@distube/ytdl-core` • `play-dl`
 * **Clean Stream Extraction:** Resolves high-bitrate audio streams directly from YouTube and SoundCloud without third-party advertisements.
 * **Native Audio Lifecycle:** Continuous background playback utilizing `expo-audio` with lock screen playback controls, track progress scrubbing, and local file caching.
+
+
+#### 09 // RAHTI STORE — Multilingual E-Commerce & Rapid Order Routing Engine
+* **Repository:** [Lpiks/rahti-store](https://github.com/Lpiks/rahti-store)
+* **Stack:** `React 18` • `Vite 6` • `Tailwind CSS v4` • `i18next` • `WhatsApp Business API`
+* **Trilingual Dynamic RTL Engine:** Instant seamless bi-directional switching between Arabic (`dir="rtl"`), French, and English with zero layout shift.
+* **Frictionless Conversion Pipeline:** Eliminates mandatory checkout accounts by routing dynamic localized carts directly to WhatsApp business APIs and serverless Google Sheets operations.
 
 ---
 
